@@ -3,11 +3,7 @@ name: Twitter Post On Release
 env:
   VS_WORKFLOW_TYPE: "twitter-post"
 
-on:
-  release:
-    types:
-      - published
-
+on: workflow_dispatch
 jobs:
   twitter_post:
     name: "🐦  Tweet"
