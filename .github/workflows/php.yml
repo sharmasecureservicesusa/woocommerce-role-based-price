@@ -3,14 +3,7 @@ name: PHP CI/CD
 env:
   VS_WORKFLOW_TYPE: "php-cicd"
 
-on:
-  push:
-    branches:
-      - master
-      - main
-    paths:
-      - '**.php'
-
+on: workflow_dispatch
 jobs:
   apigen_docs:
     name: "ApiGen Docs"
